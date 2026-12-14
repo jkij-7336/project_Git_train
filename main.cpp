@@ -1,12 +1,9 @@
 #include <iostream>
 
-
 int main() {
+    auto pomnoz = [](int a, int b){ return a * b; };
 
-    const auto lang = "C++";
-    std::cout << "Hello and welcome to " << lang << "!\n";
-
-    printf("Bye!");
-
+    std::cout << "W drugim branchu; 2 * 3 = " << pomnoz(2, 3) << std::endl;
+    std::cout << "Hello, World!" << std::endl;
     return 0;
 }
